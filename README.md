@@ -91,6 +91,13 @@ ee-resolution-patch.exe revert
 
 That writes the original resolution values back into `EE-AOC.exe`.
 
+## Recommendations
+
+I recommend using the [ZoomChanger](https://github.com/j-frei/EmpireEarthZoomChanger) by [j-frei](https://github.com/j-frei) together with this patch.  
+I tested both tools in combination and they work without interfering with each other.
+
+It lets you zoom further out, so you can see more of the map on higher resolutions.
+
 ## Proton (Linux only)
 
 With plain Wine it works flawless. With Proton not. <br>
@@ -106,3 +113,7 @@ See the [LICENSE](LICENSE) file for the full text.
 
 The source code (`ee-resolution-patch.c`) is available in this repository.  
 Binaries for Linux and Windows are provided in the [Releases](https://github.com/Trypezz/Empire-Earth-AoC-resolution-patch/releases).
+
+## Deep Dive?
+
+If you are interested how I worked through this and created this patch you can read it here in my [Deep Dive](DeepDive.md).
