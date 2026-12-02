@@ -3,6 +3,22 @@
 This is a binary patch for the expansion "The Art of Conquest" from the game "Empire Earth". <br>
 This patch makes the game use the size in `resolution.conf`, to render it natively instead of just upscaling.
 
+## Comparison
+
+Example is in 1440p (2560x1440)
+
+#### Intro Video
+
+| Without patch                                | With patch                                          |
+| -------------------------------------------- | --------------------------------------------------- |
+| <img src="screens/Logo-Vid.png" width="400"> | <img src="screens/Logo-Vid-wPatch.png" width="400"> |
+
+#### Main Menu
+
+| Without patch                                 | With patch                                           |
+| --------------------------------------------- | ---------------------------------------------------- |
+| <img src="screens/Main-Menu.png" width="400"> | <img src="screens/Main-Menu-wPatch.png" width="400"> |
+
 ## **Disclaimer**
 
 This is an unofficial fan-made tool. It is not affiliated with, endorsed by, or connected to Sierra Entertainment, Mad Doc Software, Rebellion Developments, or any other rights holder of Empire Earth.  
