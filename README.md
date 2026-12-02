@@ -3,17 +3,23 @@
 This is a binary patch for the expansion "The Art of Conquest" from the game "Empire Earth". <br>
 This patch makes the game use the size in `resolution.conf`, to render it natively instead of just upscaling.
 
+## **Disclaimer**
+
+This is an unofficial fan-made tool. It is not affiliated with, endorsed by, or connected to Sierra Entertainment, Mad Doc Software, Rebellion Developments, or any other rights holder of Empire Earth.  
+You need a legally obtained copy of the game. This tool only modifies your local `EE-AOC.exe`.  
+Always keep a backup of your original executable. Use at your own risk.
+
 ## IMPORTANT
 
 This patch makes the game render in the chosen resolution natively! So expect some more pixels and smaller text depending on your resolution!
 
 ---
 
-It knows the Gold Edition build from Steam. `EE-AOC.exe` must be 6278504 bytes. The base game, `Empire Earth.exe`, is not changed. Art of Conquest still needs that base-game directory next to it.
+It knows the Gold Edition build from Steam (only tested on that version). `EE-AOC.exe` must be 6278504 bytes. The base game, `Empire Earth.exe`, is not changed. Art of Conquest still needs that base-game directory next to it.
 
 ## Files
 
-Get the following files from the [release page](https://github.com/Trypezz/Empire-Earth-AoC-resolution-patch/releases/latest). <br> 
+Get the following files from the [release page](https://github.com/Trypezz/Empire-Earth-AoC-resolution-patch/releases/latest). <br>
 Copy these (depending on your OS) into the Art of Conquest directory, next to `EE-AOC.exe`.
 
 - `ee-resolution-patch` on Linux
@@ -32,6 +38,8 @@ height = 1440
 This patch currently does not support ultrawide-resolutions.
 
 ## Apply
+
+**Note:** The tool overwrites `EE-AOC.exe`. Make a backup first if you want to be safe. You can always restore the original values with the `revert` command, explained in the next topic.
 
 Open a terminal in the Art of Conquest directory.
 
@@ -70,4 +78,15 @@ That writes the original resolution values back into `EE-AOC.exe`.
 ## Proton (Linux only)
 
 With plain Wine it works flawless. With Proton not. <br>
-I tested it with multiple Proton Versions and the only ones that seems to work are the GE-Proton Versions.
+I tested it with multiple Proton Versions and the only ones that seems to work are the GE-Proton Versions. <br>
+Other Proton Versions mess with the rendering or how its displayed. Some versions re-render the frame when the mouse moves for example, which causes flickering, others makes it freeze or crash with this patch.
+
+## License
+
+This project is licensed under the GNU General Public License v3.0.  
+See the [LICENSE](LICENSE) file for the full text.
+
+## Source Code
+
+The source code (`ee-resolution-patch.c`) is available in this repository.  
+Binaries for Linux and Windows are provided in the [Releases](https://github.com/Trypezz/Empire-Earth-AoC-resolution-patch/releases).
