@@ -13,7 +13,7 @@ It knows the Gold Edition build from Steam. `EE-AOC.exe` must be 6278504 bytes. 
 
 ## Files
 
-Get the following files from the [release page](https://github.com/Trypezz/Empire-Earth-Resolution-Patch/releases/latest). <br>
+Get the following files from the [release page](https://github.com/Trypezz/Empire-Earth-AoC-resolution-patch/releases/latest). <br> 
 Copy these (depending on your OS) into the Art of Conquest directory, next to `EE-AOC.exe`.
 
 - `ee-resolution-patch` on Linux
