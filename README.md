@@ -68,7 +68,7 @@ On Linux:
 On Windows, in Command Prompt or PowerShell:
 
 ```
-ee-resolution-patch.exe apply
+start ee-resolution-patch.exe apply
 ```
 
 That rewrites `EE-AOC.exe` so the game asks for your size instead of the forced 640x480 or 1024x768. It does not change `ddraw.dll`, `dxcfg.ini`, or how the window is shown, like some other patches do. Start the game the same way you did before.
@@ -86,7 +86,7 @@ On Linux:
 On Windows:
 
 ```
-ee-resolution-patch.exe revert
+start ee-resolution-patch.exe revert
 ```
 
 That writes the original resolution values back into `EE-AOC.exe`.
