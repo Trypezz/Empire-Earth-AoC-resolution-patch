@@ -31,7 +31,17 @@ This patch makes the game render in the chosen resolution natively! So expect so
 
 ---
 
-It knows the Gold Edition build from Steam (only tested on that version). `EE-AOC.exe` must be 6278504 bytes. The base game, `Empire Earth.exe`, is not changed. Art of Conquest still needs that base-game directory next to it.
+It only knows the Gold Edition build from Steam (only tested on that version). `EE-AOC.exe` must be 6278504 bytes. The base game, `Empire Earth.exe`, is not changed. Art of Conquest still needs that base-game directory next to it.
+
+## Known issues
+
+- It was only tested on the Steam Version. I don't have the other Versions so I cannot test them.
+
+- If you use the middle mouse button to scroll, the mouse can be softly blocked so you need to push the mouse more into that direction for it to work correctly again.
+
+- If you tab out the game can become a small window, forcing the old resolution on it again. Forcing fullscreen again fixes that. Because with that patch it renders on the resolution its given.
+
+- The Scenario-Editor is bugged out with that patch. The window stays in the native resolution you've set but all other things are still in the old forced resolution. So the editor itself is still in 640x480 or 1024x768.
 
 ## Files
 
