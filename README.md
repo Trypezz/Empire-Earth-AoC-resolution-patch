@@ -37,6 +37,8 @@ It only knows the Gold Edition build from Steam (only tested on that version). `
 
 - It was only tested on the Steam Version. I don't have the other Versions so I cannot test them.
 
+- There are still traces of previous solutions (like patching the GOG-Wrapper). I try to remove those in the next update, because they are not really needed anymore.
+
 - If you use the middle mouse button to scroll, the mouse can be softly blocked so you need to push the mouse more into that direction for it to work correctly again.
 
 - If you tab out the game can become a small window, forcing the old resolution on it again. Forcing fullscreen again fixes that. Because with that patch it renders on the resolution its given.
@@ -127,3 +129,5 @@ Binaries for Linux and Windows are provided in the [Releases](https://github.com
 ## Deep Dive?
 
 If you are interested how I worked through this and created this patch you can read it here in my [Deep Dive](DeepDive.md).
+
+<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=Trypezz.Empire-Earth-AoC-resolution-patch&"  />
