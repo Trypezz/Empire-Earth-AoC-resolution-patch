@@ -14,7 +14,7 @@ This is the record of the work, not the user guide. `README.md` is the user guid
 
 The goal was one thing. Art of Conquest on the Steam Gold Edition build should render at a chosen size, native, not stretched up from 640x480 or 1024x768. Menus, the intro, and a match all had to use that resolution. The base game exe is not touched because most players only use the expansion.
 
-The build this knows is `EE-AOC.exe` at 6278504 bytes, image base `0x400000`. A different build is refused. The check is the file size, then the original bytes at each site. The GOG `ddraw.dll` next to it is 1658880 bytes, version 1.1.0.6046, image base `0x18000000`. This program does not read that file. I just mention it here because it was part of the wrapper patch before.
+The build this knows is `EE-AOC.exe` at 6278504 bytes, image base `0x400000`. A different build is refused. The check is the file size, then the original bytes at each site. The GOG `ddraw.dll` next to it is 1658880 bytes, version 1.1.0.6046, image base `0x18000000`. This program does not read that file.
 
 ## What the game was doing
 
@@ -109,7 +109,7 @@ Later comparison, recorded in `README.md`, is that GE-Proton is the Steam Play f
 
 `Empire Earth.exe` is the base game. AoC checks that it is installed. Patching it does not change AoC's video mode.
 
-`ddraw.dll` and `dxcfg.ini` stay stock on a new apply. Changing them is what made the mouse depend on the host.
+`ddraw.dll` and `dxcfg.ini` are not opened. Changing them is what made the mouse depend on the host.
 
 ## Technical References
 

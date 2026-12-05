@@ -427,34 +427,6 @@ static int transform(const char *dir, int width, int height, int revert) {
   return 0;
 }
 
-static int restore_bpp(const char *dir) {
-  static const uint8_t changed[4] = {0x20, 0x00, 0x00, 0x00};
-  static const uint8_t orig[4] = {0x10, 0x00, 0x00, 0x00};
-  char aoc[4096];
-  char exe_path[4096];
-  uint8_t *exe;
-  if (find_aoc(dir, aoc, sizeof aoc) != 0) {
-    return -1;
-  }
-  if (join_path(exe_path, sizeof exe_path, aoc, "EE-AOC.exe") != 0) {
-    return -1;
-  }
-  exe = read_exact(exe_path, EXE_SIZE);
-  if (!exe) {
-    return -1;
-  }
-  if (memcmp(exe + 0x14471B, changed, 4) == 0) {
-    memcpy(exe + 0x14471B, orig, 4);
-    if (write_exact(exe_path, exe, EXE_SIZE) != 0) {
-      free(exe);
-      return -1;
-    }
-    printf("  restored color depth\n");
-  }
-  free(exe);
-  return 0;
-}
-
 static int eq_ci(const char *a, const char *b) {
   while (*a && *b) {
     if (tolower((unsigned char)*a) != tolower((unsigned char)*b)) {
@@ -640,10 +612,6 @@ int main(int argc, char **argv) {
       return 1;
     }
     printf("Game should be patched.\n");
-  }
-  if (restore_bpp(dir) != 0) {
-    fprintf(stderr, "%s\n", errbuf);
-    return 1;
   }
   return 0;
 }
