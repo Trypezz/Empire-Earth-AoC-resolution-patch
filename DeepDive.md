@@ -14,7 +14,7 @@ This is the record of the work, not the user guide. `README.md` is the user guid
 
 The goal was one thing. Art of Conquest on the Steam Gold Edition build should render at a chosen size, native, not stretched up from 640x480 or 1024x768. Menus, the intro, and a match all had to use that resolution. The base game exe is not touched because most players only use the expansion.
 
-The build this knows is `EE-AOC.exe` at 6278504 bytes, image base `0x400000`. The GOG `ddraw.dll` next to it is 1658880 bytes, version 1.1.0.6046, image base `0x18000000`. A different build is refused. The check is the file size, then the original bytes at each site.
+The build this knows is `EE-AOC.exe` at 6278504 bytes, image base `0x400000`. A different build is refused. The check is the file size, then the original bytes at each site. The GOG `ddraw.dll` next to it is 1658880 bytes, version 1.1.0.6046, image base `0x18000000`. This program does not read that file. I just mention it here because it was part of the wrapper patch before.
 
 ## What the game was doing
 
@@ -34,7 +34,7 @@ An early patch forced those stores. A code cave in the `0xCC` padding at file `0
 
 On plain Wine that did what it said. The window was the chosen size. On Proton it fought the host. The picture flickered when the mouse moved. The cursor hit an invisible wall. If the cursor left the window the picture went black and the sound kept going. Turning Proton's fullscreen hack off, together with Xalia, froze the mouse instead.
 
-The wrapper was not a resolution setting. It was a second window manager. The current program does not apply that patch. `ddraw_sites()` is still in the C file so an old patched `ddraw.dll` can be put back. Apply and revert both call `restore_old_files()`. If the cave at `0x6B30` still has the old `C7 05` pattern, the width and height are read out of it and every old site is restored. If `dxcfg.ini` says `aspect=disabled`, that is put back to `aspect=enabled`.
+The wrapper was not a resolution setting. It was a second window manager. The current program does not apply that patch, and it does not open `ddraw.dll` or `dxcfg.ini`.
 
 ## What actually gets patched
 
